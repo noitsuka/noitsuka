@@ -10,6 +10,8 @@ procurando   primeira vaga em backend, júnior ou estágio, remoto ou híbrido
 
 **[zpektral](https://github.com/noitsuka/zpektral)**: digite o produto e o CEP e veja o preço final em mais de 60 lojas, com frete, desconto no Pix e juros.
 
+**[MiNetworth](https://github.com/noitsuka/minetworth)**: controle financeiro pessoal que mostra quanto dá para gastar até o fim do mês sem o saldo ficar negativo em nenhum dia, contando faturas, parcelas e contas que ainda vão vencer. No ar em [minetworth.vercel.app](https://minetworth.vercel.app).
+
 #### Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
